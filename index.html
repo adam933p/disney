@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disney+ | Films et séries en streaming</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/favicon-V1.png">
+</head>
+<body>
+
+    <!-- la barre de navigation en haut de la page -->
+    <nav class="navbar">
+        <div class="nav-langue">
+            <img src="images/logo-planete.svg" alt="langue"> Français &#x2304;
+        </div>
+        <!-- ce logo s'affiche uniquement sur tablette/mobile -->
+        <div class="nav-logo">
+            <a href="index.html">
+                <img src="images/grand-logo-disney-plus.png" alt="Disney+">
+            </a>
+        </div>
+        <div>
+            <button class="btn-sidentifier">S'identifier</button>
+        </div>
+    </nav>
+
+    <!-- la mosaique est en background css, le texte est par dessus -->
+    <section class="hero">
+
+        <!-- le texte qui s'affiche en bas de la section hero -->
+        <div class="hero-contenu">
+            <h1>Nouvelles productions originales, grands films, séries cultes et encore + en streaming</h1>
+            <p class="sous-titre">Sans coût additionnel. Sans engagement.*</p>
+            <p class="texte-email">Entrez votre adresse e-mail pour commencer ou réactiver votre abonnement.</p>
+
+            <!-- formulaire d'inscription -->
+            <div class="formulaire-email">
+                <input type="email" placeholder="Adresse e-mail">
+                <button class="btn-inscrire">S'inscrire</button>
+            </div>
+
+            <p class="hero-promo">
+                Profitez de 12 mois au prix de 10 avec un abonnement Premium ou Standard annuel.
+                Économies par rapport à un an d'abonnement mensuel.
+            </p>
+
+            <p class="hero-disclaimer">
+                * La résiliation prend effet à la fin de la période d'abonnement en cours. Abonnement requis.<br>
+                <em>Becoming Karl Lagerfeld</em> en streaming dès le 7 juin.
+            </p>
+
+            <span class="fleche-bas">&#8964;</span>
+        </div>
+    </section>
+
+    <!-- texte a gauche, image shogun a droite -->
+    <section class="section-exclusif">
+        <div class="exclusif-haut">
+
+            <!-- cote gauche : texte -->
+            <div class="exclusif-texte">
+                <h2>Seulement sur Disney+</h2>
+                <p>Des séries et productions originales exclusives que vous ne trouverez sur aucun autre service de streaming.</p>
+                <p class="copyright-shogun">© 2023 TAS Rights Management LLC</p>
+            </div>
+
+            <!-- cote droit : image shogun -->
+            <div class="exclusif-image">
+                <img src="images/original_4.jpeg" alt="Shogun">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section-abonnement">
+        <h2>Sélectionnez votre abonnement</h2>
+
+        <div class="tableau-abonnement">
+            <table>
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th class="th-plan">
+                            STANDARD<br>AVEC PUB
+                            <span class="prix">5,99 € / mois</span>
+                        </th>
+                        <th class="th-plan">
+                            STANDARD
+                            <span class="prix">8,99 € / mois</span>
+                        </th>
+                        <th class="th-plan premium">
+                            PREMIUM
+                            <span class="prix">11,99 € / mois</span>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="ligne-annuel">
+                        <td class="label-feature">Profitez de 12 mois au prix de 10*</td>
+                        <td class="prix-annuel-non-dispo">—</td>
+                        <td><u>89,90 € / an</u></td>
+                        <td class="td-premium"><u>119,90 € / an</u></td>
+                    </tr>
+                    <tr>
+                        <td class="label-feature">Qualité vidéo jusqu'à</td>
+                        <td class="qualite-video">1080p Full HD</td>
+                        <td class="qualite-video">1080p Full HD</td>
+                        <td class="qualite-video td-premium">4K Ultra HD et HDR</td>
+                    </tr>
+                    <tr>
+                        <td class="label-feature">Lectures simultanées</td>
+                        <td>2</td>
+                        <td>2</td>
+                        <td class="td-premium">4</td>
+                    </tr>
+                    <tr>
+                        <td class="label-feature">Téléchargements</td>
+                        <td><span class="tiret">—</span></td>
+                        <td><img src="images/logo-valide-blanc.svg" alt="oui"></td>
+                        <td class="td-premium"><img src="images/logo-valide-blanc.svg" alt="oui"></td>
+                    </tr>
+                    <tr>
+                        <td class="label-feature">Prise en charge de Dolby Atmos</td>
+                        <td><span class="tiret">—</span></td>
+                        <td><span class="tiret">—</span></td>
+                        <td class="td-premium"><img src="images/logo-valide-blanc.svg" alt="oui"></td>
+                    </tr>
+                    <tr>
+                        <td class="label-feature">Streaming sans publicité**</td>
+                        <td><span class="tiret">—</span></td>
+                        <td><img src="images/logo-valide-blanc.svg" alt="oui"></td>
+                        <td class="td-premium"><img src="images/logo-valide-blanc.svg" alt="oui"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="footnotes-abonnement">
+            * Économies par rapport à un an d'abonnement mensuel.<br>
+            ** Toutes les offres d'abonnements peuvent inclure des bandes-annonces pour nos films de cinéma, la promotion
+            de produits et services Disney, des messages de parrainage et autres contenus promotionnels limités.
+            La qualité audio et vidéo dépend du débit Internet et des capacités de votre appareil.
+            Abonnement Standard avec pub : pas disponible sur certains appareils, et ne permet pas les téléchargements.
+            <a href="#">En savoir plus</a>.
+        </p>
+    </section>
+
+    <section class="section-envies">
+        <h2>Regardez selon vos envies</h2>
+        <p class="sous-titre-envies">Profitez des plus belles histoires au monde, partout et à tout moment.</p>
+
+        <!-- l'image avec la tele grey's anatomy, le laptop the bear, la tablette indiana jones -->
+        <div class="img-appareils-container">
+            <img src="images/devices-mockup.png" alt="Regardez sur tous vos appareils">
+        </div>
+
+        <!-- les 3 features -->
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="feature-icone">
+                    <img src="images/logo-bobine-film.png" alt="divertissement">
+                </div>
+                <h3>Un divertissement sans fin</h3>
+                <p>Découvrez des milliers d'heures de séries, films et productions originales.</p>
+            </div>
+
+            <div class="feature-item">
+                <div class="feature-icone">
+                    <img src="images/logo-ecran-couleur.png" alt="appareils">
+                </div>
+                <h3>Disponible sur vos appareils préférés</h3>
+                <p>Utilisez jusqu'à 4 appareils compatibles en simultané.</p>
+            </div>
+
+            <!-- original_9.png c'est l'icone du controle parental (118x118) -->
+            <div class="feature-item">
+                <div class="feature-icone">
+                    <img src="images/original_9.png" alt="controle parental">
+                </div>
+                <h3>Un contrôle parental intuitif</h3>
+                <p>Protégez votre famille avec un contrôle parental simple d'utilisation.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-faq">
+        <h2>Questions fréquentes</h2>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Qu'est-ce que Disney+ ?</span>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-reponse">
+                <p>Disney+ est la destination des univers Disney, Pixar, Marvel, Star Wars, National Geographic, Star et encore +.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Que puis-je regarder sur Disney+ ?</span>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-reponse">
+                <p>Disney+ vous offre une collection d'histoires qui ne cesse de s'agrandir :</p>
+                <ul>
+                    <li>Des séries et des films originaux exclusifs</li>
+                    <li>Des classiques intemporels aux succès récents réalisés par Walt Disney Animation Studios</li>
+                    <li>Toujours plus de divertissement avec des comédies, des drames, des histoires inspirées de faits réels et tant d'autres contenus</li>
+                    <li>Des histoires émouvantes et pour tous les âges animées par les talentueux artistes de Pixar</li>
+                    <li>Toute la saga Star Wars et une grande partie de l'univers cinématographique Marvel</li>
+                    <li>Des documentaires National Geographic, sans oublier des productions spéciales et bien plus encore</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Quel est le prix de l'abonnement Disney+ ?</span>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-reponse">
+                <p>Vous pouvez choisir parmi trois niveaux d'abonnement à Disney+ :</p>
+                <ul>
+                    <li><strong>Premium (11,99 €/mois ou 119,90 €/an)</strong> : Résolution jusqu'à 4K Ultra HD et HDR. 4 lectures simultanées. Téléchargements pour lecture hors ligne jusqu'à 10 appareils. Son Dolby Atmos sur les contenus compatibles. Sans publicité.</li>
+                    <li><strong>Standard (8,99 €/mois ou 89,90 €/an)</strong> : Résolution jusqu'à 1080p Full HD. 2 lectures simultanées. Téléchargements pour lecture hors ligne jusqu'à 10 appareils. Son surround 5.1 sur les contenus compatibles. Sans publicité.</li>
+                    <li><strong>Standard avec pub (5,99 €/mois)</strong> : Résolution jusqu'à 1080p Full HD. 2 lectures simultanées. Son surround 5.1 sur les contenus compatibles.</li>
+                </ul>
+                <p>À la fin de votre période d'abonnement, votre abonnement sera renouvelé automatiquement pour la même période au tarif Premium alors en vigueur, sauf si vous le résiliez avant ou si vous sélectionnez une autre offre.</p>
+                <p>Vous pouvez également offrir un an de Disney+ à un ami ou un membre de votre famille en cliquant <a href="#">ici</a>.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Quels appareils et plateformes puis-je utiliser avec Disney+ ?</span>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-reponse">
+                <p>Disney+ est accessible sur mobiles, navigateurs Web, consoles de jeux, décodeurs TV et TV connectées. Cliquez <a href="#">ici</a> pour retrouver la liste complète des appareils compatibles.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>L'abonnement Disney+ comprend-il une durée d'engagement ?</span>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-reponse">
+                <p>Disney+ est sans engagement et vous pouvez annuler votre abonnement quand vous le souhaitez. L'annulation sera effective à la fin de la période pour laquelle vous avez payé. Pour vous désabonner, suivez ces 6 étapes :</p>
+                <ol>
+                    <li>Identifiez-vous sur www.DisneyPlus.com</li>
+                    <li>Sélectionnez votre profil</li>
+                    <li>Sélectionnez Compte</li>
+                    <li>Sélectionnez votre abonnement</li>
+                    <li>Sélectionnez Résilier l'abonnement</li>
+                    <li>Sélectionnez Continuer pour résilier</li>
+                </ol>
+                <p>Pour plus d'informations, cliquez <a href="#">ici</a>.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="section-appareils">
+        <h2>Accessible sur vos appareils préférés</h2>
+
+        <div class="grille-appareils">
+            <div class="appareil-item">
+                <img src="images/logo-television.png" alt="Télévisions">
+                <h3>Télévisions</h3>
+                <p>
+                    Amazon Fire TV<br>
+                    Appareils Android TV<br>
+                    Apple TV<br>
+                    Chromecast<br>
+                    TV LG<br>
+                    Roku<br>
+                    Samsung
+                </p>
+            </div>
+
+            <div class="appareil-item">
+                <img src="images/logo-ecran-ordinateur.png" alt="Ordinateurs">
+                <h3>Ordinateurs</h3>
+                <p>
+                    Chrome OS<br>
+                    MacOS<br>
+                    PC Windows
+                </p>
+            </div>
+
+            <div class="appareil-item">
+                <img src="images/logo-tablet.png" alt="Mobiles et tablettes">
+                <h3>Mobiles et tablettes</h3>
+                <p>
+                    Tablettes Amazon Fire<br>
+                    Mobiles et tablettes Android<br>
+                    iPhone &amp; iPad
+                </p>
+            </div>
+
+            <div class="appareil-item">
+                <img src="images/logo-manette.png" alt="Consoles de jeux">
+                <h3>Consoles de jeux</h3>
+                <p>
+                    PS4<br>
+                    PS5<br>
+                    Xbox One<br>
+                    Xbox Series X<br>
+                    Xbox Series S
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">
+            <!-- logo disney+ en bas de page -->
+            <img src="images/grand-logo-disney-plus.png" alt="Disney+">
+        </div>
+
+        <div class="footer-langue">
+            <img src="images/logo-planete.svg" alt="langue">
+            Français &#x2304;
+        </div>
+
+        <div class="footer-liens">
+            <a href="#">Conditions générales d'abonnement</a>
+            <a href="#">Règles de Respect de la Vie Privée</a>
+            <a href="#">Droits Données dans l'UE et au R-U</a>
+            <a href="#">Politique de cookies</a>
+            <a href="#">Publicités ciblées par centres d'intérêt</a>
+            <a href="#">Appareils compatibles</a>
+            <a href="#">Aide</a>
+            <a href="#">Offrez Disney+</a>
+            <a href="#">À propos de Disney+</a>
+            <a href="#">Gérer les préférences de confidentialité</a>
+        </div>
+
+        <div class="footer-disclaimer">
+            <p>Le contenu et les plateformes disponibles peuvent varier selon la zone géographique.</p>
+            <p>© 2024 Disney et ses sociétés affiliées. Tous droits réservés.</p>
+        </div>
+
+        <div class="lien-langue-switch">
+            <a href="en.html">&#127468;&#127463; Switch to English</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
